@@ -1,0 +1,838 @@
+@import url(./reset.css);
+@import url(./fonts.css);
+
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff;
+}
+html{
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+.container{
+    max-width: 1400px;
+    padding: 0 15px;
+    margin: auto;
+}
+header .top-bar{
+    font-size: 1rem;
+    color: #fff;
+    padding: 18px 0;
+    background: #016B38;
+}
+header .top-bar-container{
+    display: flex;
+    justify-content: space-between;
+}
+
+header .contacts, header .social{
+display: flex;
+align-items: center;
+}
+header .contacts{
+    gap: 30px;
+}
+header .contacts span{
+    font-size: 0.9rem;
+}
+header .social{
+    gap: 35px;
+}
+header li{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+header .contacts li i{
+    font-size: 0.935rem;
+}
+
+header .social li i{
+    font-size: 1.2rem;
+}
+header .top-bar li a{
+    color: #fff;
+}
+
+header .navbar .logo{
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+header .navbar .logo a{
+    display: flex;
+    align-items: center;
+    color: #016B38;
+}
+
+header .navbar .logo .logo-content{
+    text-align: center;
+}
+
+header .navbar .logo img{
+    object-fit: contain;
+    width: 3rem;
+}
+
+header .navbar{
+background: #fff;
+height: 80px;
+}
+
+header .navbar .logo p{
+    font-size: 0.8rem;
+}
+
+header .navbar .navbar-container{
+     height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .navbar nav ul{
+     height: 100%;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+header .navbar nav ul li{
+    width: 7rem;
+ height: 100%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ border-bottom: 3px solid transparent;
+ transition: 0.3s;
+}
+header .navbar .navbar-container nav{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .navbar nav ul li a{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5E5E5E;
+}
+header .navbar nav ul li:hover{
+    background: #FAFAFA;
+    font-weight: 600;
+    border-bottom: 3px solid #B08968;
+}
+
+header .navbar nav ul li:hover a, header .navbar nav ul li:hover a::before{
+    color: #B08968;
+}
+
+header .navbar nav a::before {
+    content: "▪";padding-right: 8px;
+    color: #5E5E5E;
+}
+
+header .navbar nav .burger-menu{
+    display: none;
+}
+
+
+
+
+main .hero{
+    background:url('../images/hero-bg.svg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    position: relative;
+}
+.hero::before, .projects::before, .equipment::before {
+    content: '';
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+.hero::before{
+    background-color: #091F14;
+    opacity: 0.6;
+}
+
+main .hero .hero-content{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 203px 40px;
+    color: #fff;
+    gap: 4rem;
+}
+main .hero .hero-content .hero-info{
+    display: flex;
+    gap: 25px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main .hero .hero-content .hero-info h1{
+    font-size: 4rem;
+    text-align: center;
+}
+
+main .hero .hero-content .hero-info p{
+    font-size: 1.1rem;
+    max-width:39rem;
+    font-weight: 300;
+    text-align: center;
+}
+
+main button{
+      background: none;
+    border: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8em;
+    padding: 1.25em 3em;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.3s;
+}
+main button i{
+    font-size: 0.6rem;
+}
+main .hero .hero-content button{
+    border: 2px solid #FFFFFF;
+}
+
+main .hero .hero-content button:hover{
+    background: #ffffff33;
+}
+
+
+main .about{
+    background: url(../images/about-bg.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+main .about-container{
+    padding: 100px 40px 100px 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 7rem;
+}
+main .about-img{
+     width: 50%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+main .about-img img {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+main .about-img .border-one-img, .about-img .border-two-img {
+  position: absolute;
+  border: 1px solid #016B38;
+}
+main .about-img .border-one-img {
+  width: 100%;
+  height: 100%;
+  top: -44px;
+  left: -50px;
+}
+main .about-img .border-two-img{
+      width: 100%;
+  height: 100%;
+  bottom: -35px;
+  right: -50px;
+}
+
+main .about-content{
+    width: 50%;
+}
+main h2{
+  font-size: 2.2rem;
+  font-weight: 700;
+  position: relative;
+   width: fit-content;
+}
+
+main h2::before{
+    content: '';
+    position: absolute;
+    bottom: -1rem;
+    left: 0;
+    width: 4rem;
+    height: 3px;
+    background-color: #B08968;
+}
+
+main .about-content p {
+  font-size: 1rem;
+  line-height: 28px;
+  color: #5E5E5E;
+  margin-top: 50px;
+  max-width: 55rem;
+}
+
+main .about-content button, main .equipment-container button, main .news-container .news-btn{
+    background: #B08968;
+    margin-top: 40px;
+}
+
+main .about-content button:hover, main .equipment-container button:hover, main .news-container .news-btn:hover{
+    background:#8d6d53;
+}
+
+main .projects{
+    background: url('../images/projects-bg.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+main .projects .projects-container{
+    position: relative;
+    padding: 74px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 66px;
+}
+
+main .projects::before{
+    background: #000000;
+    opacity: 0.9;
+}
+
+
+main .projects-container h2{
+     color: #FFFFFF;
+}
+main .projects .top-projects{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+main .projects .top-projects button{
+    border: 1px solid #B08968;
+}
+main .projects .top-projects button:hover{
+ background:#8d6d53;
+ border: 1px solid #8d6d53;
+}
+main .projects .project-cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+}
+main .projects .project-cards .project-card{
+    height: 23rem;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    overflow: hidden;
+}
+main .projects .project-cards .project-card::before{
+    content: '';
+    position: absolute;
+    
+    width: 100%;
+    height: 100%;
+    background-image: inherit;
+    background-size: cover;
+    background-position: 50% 85%;
+    background-repeat: no-repeat;
+      transition: 0.3s;
+}
+main .projects .project-cards .project-card:hover::before{
+    transform: scale(1.2);
+}
+
+main .projects .project-cards .project-card .card-content{
+    padding: 127px 20px 27px;
+    width: 100%;
+    color: #fff;
+    background: linear-gradient(to top, #000000, #00000000);
+    gap: 27px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+main .projects .project-cards button, main .services .services-cards button, main .news .news-cards button{
+    padding: 0;
+}
+main .projects .project-cards button{
+        color: #B08968;
+}
+main .projects .project-cards .project-card .card-content h3{
+    max-width: 13rem;
+    font-size: 1.2rem;
+}
+main .projects .project-cards .project-card .card-content h3, main .projects .project-cards .project-card .card-content button,
+main .services h3, main .services .services-cards button, main .news .news-cards button{
+     font-weight: 500;
+}
+
+
+
+main .services{
+    background-image: url('../images/services-bg.svg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+main .services .service-container{
+    padding: 80px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 110px;
+}
+main .services .services-cards{
+width: 100%;
+display: grid;
+grid-gap: 20px;
+grid-template-columns: repeat(3,1fr);
+grid-template-rows: repeat(2,1fr);
+}
+
+main .services .services-cards .service-card{
+    padding: 45px 40px;
+    background: #FFFFFF;
+    box-shadow:0 6px 10px #0000001A;
+    gap: 24px;
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: start;
+    justify-items: start;
+    transition: 0.3s;
+    border-bottom: 6px solid transparent;
+}
+main .services h2, main .services h3, main .news h3,  main .news h2, main .about h2{
+    color: #2B2B2B;
+}
+main .services .services-cards .service-card p, main .news p{
+    line-height: 22px;
+    color: #5E5E5E;
+    font-size: 0.85rem;
+    max-width: 20rem;
+}
+main .services .services-cards button{
+    color: #5E5E5E;
+}
+main .services .services-cards .service-card:hover button{
+    color: #016B38;
+}
+main .services .services-cards .service-card:hover{
+    border-bottom: 6px solid #016B38;
+     transform: translateY(-15px);
+}
+main .services .services-cards h3{
+    font-size: 1.8rem;
+}
+main .services .services-cards .service-card .icon{
+    margin-bottom: 10px;
+    max-width: 3.1rem;
+}
+
+
+main .equipment{
+    background-image: url('../images/equipment-bg.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+main .equipment::before{
+    background: #000000;
+    opacity: 0.9;
+}
+
+main .equipment-container{
+    padding: 90px 40px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+main .equipment-container h2{
+    color: #FFFFFF;
+    margin-bottom: 60px;
+}
+
+main .equipment-container h2::before{
+    left: 50%;
+    transform: translateX(-50%);
+}
+ main .equipment .equipment-cards{
+    width: 100%;
+    display: grid;
+    grid-gap: 20px;
+    grid-template-columns: repeat(4,1fr);
+ }
+ main .equipment .equipment-cards .equipment-card{
+    box-shadow: 0 6px 8px #00000026;
+    transition: 0.3s;
+ }
+ main .equipment .equipment-cards .equipment-card:hover{
+    transform: scale(1.05);
+ }
+ main .equipment .equipment-cards .equipment-card h3{
+    font-size: 1.1rem;
+ }
+  main .equipment .equipment-cards .equipment-card img{
+    width: 100%;
+    display: block;
+  }
+  main .equipment .equipment-cards .equipment-content{
+    padding: 25px 20px;
+    background-color: #FFFFFF;
+    color: #2a2a2a;
+  }
+
+  main .news{
+    background: url('../images/news-bg.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  main .news .news-container{
+    padding: 90px 40px 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+    main .news .news-container h2{
+        margin-bottom: 50px;
+    }
+  main .news .news-cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+  }
+    main .news .news-cards .news-card{
+    background: #FFFFFF;
+    border: 1px solid #B0BDB7;
+    box-shadow: 0 3px 8px #161F3526;
+    border-bottom: 6px solid #B0BDB7;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+   }
+    main .news .news-cards .news-card img{
+    width: 100%;
+    transition: 0.3s;
+    display: block;
+   }
+   main .news .news-cards .news-card:hover img{
+    transform: scale(1.05);
+   }
+   main .news .news-cards .news-card .img-content{
+    overflow: hidden;
+   }
+
+   main .news .news-cards .news-card .card-content{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 17px 20px 30px;
+   }
+
+    main .news .news-cards .news-card .card-content .card-date{
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid #D3DCE9;
+    }
+
+    main .news .news-cards .news-card:hover{
+    border-bottom: 6px solid #016B38;
+     transform: translateY(-15px);
+}
+    main .news .news-cards .news-card .card-content .card-date span{
+        color: #5E5E5E;
+        font-size: 0.9rem;
+    }
+
+    main .news .news-cards .news-card .card-content .card-date i{
+        color: #016B38;
+        font-size: 1rem;
+    }
+
+    main .news .news-cards .news-card .card-content button{
+        color: #016B38;
+        justify-content: flex-start;
+        font-size: 1rem;
+    }
+    main .news-btn{
+    align-self: center;
+    }
+    
+
+    
+@media (max-width:1125px) {
+    header .navbar nav ul li {
+        width: 5.3rem;
+    }
+    header .navbar nav a::before {
+    display: none;
+    }
+    header .navbar{
+        font-size: 0.9rem;
+        height: 60px;
+    }
+    header .navbar .logo img{
+        width: 2.5rem;
+    }
+    header .navbar .logo p{
+    font-size: 0.7rem;
+}
+
+    main .hero .hero-content .hero-info p{
+        font-size: 1rem;
+    }
+    main .hero .hero-content .hero-info h1{
+        font-size: 3.5rem;
+    }
+    main .hero .hero-content button{
+        font-size: 1rem;
+    }
+
+    main .about{
+        background-size: contain;
+    }
+    main .about .about-container{
+        flex-direction: column;
+        padding: 100px 40px;
+    }
+
+     main .about .about-container .about-img{
+        width: 80%;
+    }
+    main .about .about-container .about-content{
+        width: 100%;
+    }
+    
+    main .projects .project-cards,  main .equipment .equipment-cards ,main .news .news-cards{
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2,1fr);
+}
+
+main .services .services-cards{
+grid-template-columns: repeat(2,1fr);
+grid-template-rows: repeat(3,1fr);
+
+}
+
+ main .equipment .equipment-cards, main .news .news-cards{
+    grid-gap: 25px;
+ }
+
+ main .equipment-container{
+    gap: 10px;
+ }
+}
+
+@media (max-width:768px) {    
+    header .top-bar .contacts span{
+        display: none;
+    }
+    
+    header .top-bar .social li i, header .top-bar .contacts li i{
+        font-size: 1.4rem;
+    }
+    
+    header .social , header .contacts{
+        gap: 30px;
+    }
+    header .navbar nav ul li:nth-last-child(-n+5){
+        display: none;
+    }
+    header .navbar nav ul{
+        grid-template-columns:repeat(2,1fr);
+    }
+    header .navbar {
+        font-size: 0.85rem;
+    }
+    header .navbar .logo img{
+        width: 2.2rem;
+    }
+    header .navbar nav .burger-menu{
+        width: 5rem;
+        cursor: pointer;
+        font-size: 1.2rem;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #5E5E5E;
+    }
+    
+    main .projects .project-cards{
+    grid-template-columns:1fr;
+    grid-template-rows: repeat(4,1fr);
+}
+    
+    main .hero .hero-content .hero-info h1{
+        font-size: 2rem;
+    }
+    main .hero .hero-content{
+    padding: 140px 20px;
+  }
+    main button{
+        font-size: 0.8rem !important
+    }
+     main .about .about-container{
+        gap: 4rem;
+    }
+    main .about .about-container .about-img .border-one-img, main .about .about-container .about-img .border-two-img{
+        display: none;
+    }
+    main .about .about-container .about-img, main .about .about-container .about-content{
+        width: 100%;
+    }
+    main .about .about-container{
+        padding: 60px 0;
+    }
+
+
+
+    main .services .services-cards{
+grid-template-columns:1fr;
+grid-template-rows: repeat(6,1fr);
+}
+main .services .service-container{gap: 60px;}
+main .services .services-cards{grid-gap: 20px;}
+main .services .services-cards .service-card{
+    padding: 10px 20px;
+    grid-gap: 20px;
+    grid-template-columns: 1fr 2fr;
+     grid-template-areas:
+    "icon text"
+    "title button";
+    align-items: center;
+    justify-items: start;
+}
+main .services .services-cards .service-card .icon{
+  grid-area: icon;
+}
+main .services .services-cards .service-card h3{
+  grid-area: title;
+}
+main .services .services-cards .service-card p{
+  grid-area: text;
+}
+main .services .services-cards .service-card button{
+   grid-area: button;
+}
+
+    main .projects .project-cards button, main .services .services-cards button, main .news .news-cards button{
+        font-size: 1rem !important;
+    }
+
+    main h2{
+        font-size: 1.7rem !important;
+    }
+    main h3:not(main .news .news-cards h3){
+        font-size: 1.4rem !important;
+    }
+     main p{
+        font-size: 0.9rem !important;
+    }
+
+    main .about .about-container, main .projects .projects-container, 
+    main .services .service-container, main .equipment .equipment-container,
+    main .news .news-container{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+}
+
+@media (max-width:480px) {
+    main .services .service-container {
+        padding: 50px 10px;
+    }
+    main .services .services-cards .service-card {
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        justify-items: start;
+    grid-template-areas:"icon title button";
+  }
+  main .services .services-cards .service-card h3{
+    font-size: 1rem !important;
+  }
+    main .services .services-cards .service-card p{
+        display: none;
+    }
+    header .top-bar .social li i, header .top-bar .contacts li i{
+        font-size: 1rem;
+    }
+    header .top-bar{padding: 12px 0;}
+    header .social{
+        gap: 14px;
+    }
+    
+    header .navbar nav ul li{
+        display: none;
+    }
+    header .navbar {
+        height: 50px;
+    }
+     main .about .about-container{
+        gap: 3rem;
+    }
+
+    main .projects .top-projects button{
+        padding: 1.25em 1em;
+    }
+
+    main .projects .projects-container{
+        padding: 74px 10px;
+    }
+     main .equipment .equipment-cards, main .news .news-cards{
+    grid-template-columns: 1fr;
+    grid-gap: 25px;
+ }
+    main h2{
+        font-size: 1.5rem !important;
+    }
+    main h3{
+        font-size: 1.2rem !important;
+    }
+     main p{
+        font-size: 1rem !important;
+    }
+
+    main .equipment .equipment-cards .equipment-card:nth-last-child(-n+2),
+    main .news .news-cards .news-card:nth-last-child(-n+2) {
+    display: none;
+  }
+  main .equipment-container, main .news .news-container, main .hero .hero-content{
+    padding: 70px 10px;
+  }
+
+  main .about .about-container{
+    padding-left:10px;
+    padding-right: 10px;
+  }
+
+}
